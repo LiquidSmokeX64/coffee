@@ -612,7 +612,7 @@ fi
 mkfs.vfat -F 32 "${drive0}${boot0}"
 sleep 3
 clear
-mkfs.xfs -f -L "$drivename0" "${drive0}${system0}"
+mkfs.btrfs -L "$drivename0" "${drive0}${system0}"
 sleep 3
 clear
 printf "%b" "\nMounting Disks\n"
